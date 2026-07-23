@@ -1,0 +1,54 @@
+{
+  "skills": [
+    {
+      "id": "vintage-vignette",
+      "name": "Vintage Vignette",
+      "path": "vintage-vignette.md",
+      "category": "effects",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["vignette", "vintage", "edges", "darken"],
+      "description": "Darken the edges of the canvas to draw focus toward the center"
+    },
+    {
+      "id": "black-and-white-punch",
+      "name": "Black & White Punch",
+      "path": "black-and-white-punch.md",
+      "category": "color",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["black-and-white", "desaturate", "contrast"],
+      "description": "Convert a layer to a high-contrast black and white look"
+    },
+    {
+      "id": "sharpen-for-web",
+      "name": "Sharpen for Web Export",
+      "path": "sharpen-for-web.md",
+      "category": "export",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["sharpen", "export", "web", "resize"],
+      "description": "Sharpen a layer appropriately for its final export size, then export it"
+    },
+    {
+      "id": "before-after-compare",
+      "name": "Before/After Compare Layer",
+      "path": "before-after-compare.md",
+      "category": "workflow",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["compare", "duplicate", "workflow"],
+      "description": "Set up a duplicate layer for comparing an edited look against the original"
+    },
+    {
+      "id": "multi-size-export",
+      "name": "Multi-Size Export",
+      "path": "multi-size-export.md",
+      "category": "export",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["export", "batch", "resize"],
+      "description": "Export the current document as PNG/JPEG at several widths without shrinking the original"
+    }
+  ]
+}
