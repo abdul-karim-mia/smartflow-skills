@@ -7,6 +7,24 @@
       "description": "Web search — real-time search, page extraction, and site crawling built for AI agents."
     },
     {
+      "name": "Exa",
+      "url": "https://mcp.exa.ai/mcp",
+      "apiKeyUrl": "https://dashboard.exa.ai/api-keys",
+      "description": "Neural web search built for AI — semantic search, direct answers, and full page contents, not just links."
+    },
+    {
+      "name": "Linkup",
+      "url": "https://mcp.linkup.so/mcp",
+      "apiKeyUrl": "https://app.linkup.so/",
+      "description": "Natural-language web search with sourced, structured answers plus raw page fetching."
+    },
+    {
+      "name": "Firecrawl",
+      "url": "https://mcp.firecrawl.dev/<FIRECRAWL_API_KEY>/v2/mcp",
+      "apiKeyUrl": "https://firecrawl.dev/app/api-keys",
+      "description": "Web search + full-page scraping/crawling with clean structured extraction. Edit the URL to insert your API key."
+    },
+    {
       "name": "GitHub",
       "url": "https://api.githubcopilot.com/mcp/",
       "apiKeyUrl": "https://github.com/settings/tokens",
