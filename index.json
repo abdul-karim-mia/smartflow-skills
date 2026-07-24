@@ -49,6 +49,156 @@
       "version": "1.0",
       "tags": ["export", "batch", "resize"],
       "description": "Export the current document as PNG/JPEG at several widths without shrinking the original"
+    },
+    {
+      "id": "portrait-retouch",
+      "name": "Portrait Retouch",
+      "path": "portrait-retouch.md",
+      "category": "retouch",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["portrait", "skin", "retouch", "frequency-separation", "dodge-burn"],
+      "description": "Non-destructive skin smoothing, tone cleanup, and light sculpting for portraits"
+    },
+    {
+      "id": "remove-background",
+      "name": "Remove Background",
+      "path": "remove-background.md",
+      "category": "masking",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["background", "select-subject", "mask", "cut-out"],
+      "description": "Cut out a subject from its background using Select Subject and a layer mask"
+    },
+    {
+      "id": "cinematic-color-grade",
+      "name": "Cinematic Color Grade",
+      "path": "cinematic-color-grade.md",
+      "category": "color",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["color-grade", "cinematic", "vintage", "teal-orange", "presets"],
+      "description": "Apply professional color grading presets using non-destructive adjustment layers"
+    },
+    {
+      "id": "sky-replacement",
+      "name": "Sky Replacement",
+      "path": "sky-replacement.md",
+      "category": "compositing",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["sky", "replacement", "blend", "gradient-mask", "composite"],
+      "description": "Replace a dull or blown-out sky with a new sky image using a gradient mask blend"
+    },
+    {
+      "id": "batch-watermark",
+      "name": "Batch Watermark",
+      "path": "batch-watermark.md",
+      "category": "batch",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["watermark", "batch", "logo", "export"],
+      "description": "Apply a text or logo watermark to every image in a folder"
+    },
+    {
+      "id": "organize-layers",
+      "name": "Organize Layers",
+      "path": "organize-layers.md",
+      "category": "workflow",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["organize", "rename", "group", "cleanup"],
+      "description": "Clean up a messy PSD by renaming and grouping layers consistently"
+    },
+    {
+      "id": "carousel-split",
+      "name": "Carousel Split",
+      "path": "carousel-split.md",
+      "category": "export",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["carousel", "instagram", "social", "split", "export"],
+      "description": "Split a wide document into equal vertical slices for Instagram/TikTok carousels"
+    },
+    {
+      "id": "passport-photo",
+      "name": "Passport Photo",
+      "path": "passport-photo.md",
+      "category": "workflow",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["passport", "id-photo", "visa", "print"],
+      "description": "Convert a portrait into a passport or ID photo with official dimensions"
+    },
+    {
+      "id": "gradient-fade",
+      "name": "Gradient Fade",
+      "path": "gradient-fade.md",
+      "category": "effects",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["fade", "gradient-mask", "blend", "transition"],
+      "description": "Fade a layer into the background using a linear gradient on its layer mask"
+    },
+    {
+      "id": "dodge-burn",
+      "name": "Dodge & Burn",
+      "path": "dodge-burn.md",
+      "category": "retouch",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["dodge", "burn", "light-sculpting", "portrait"],
+      "description": "Set up a non-destructive 50% gray layer for dodge & burn light sculpting"
+    },
+    {
+      "id": "web-export",
+      "name": "Web Export",
+      "path": "web-export.md",
+      "category": "export",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["web", "export", "optimize", "sRGB", "resize"],
+      "description": "Export the document as a web-optimized image at the right size and quality"
+    },
+    {
+      "id": "social-export",
+      "name": "Social Media Export",
+      "path": "social-export.md",
+      "category": "export",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["social", "instagram", "facebook", "linkedin", "export"],
+      "description": "Export the document at correct dimensions for various social media platforms"
+    },
+    {
+      "id": "frequency-separation",
+      "name": "Frequency Separation",
+      "path": "frequency-separation.md",
+      "category": "retouch",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["frequency-separation", "skin", "retouch", "texture"],
+      "description": "Set up a frequency separation stack for independent tone and texture retouching"
+    },
+    {
+      "id": "generative-fill",
+      "name": "Generative Fill",
+      "path": "generative-fill.md",
+      "category": "ai",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["generative", "fill", "ai", "firefly", "selection"],
+      "description": "Use AI to fill a selection with new generated content"
+    },
+    {
+      "id": "color-correction",
+      "name": "Color Correction",
+      "path": "color-correction.md",
+      "category": "color",
+      "author": "smartflow",
+      "version": "1.0",
+      "tags": ["color", "correction", "levels", "tone", "contrast"],
+      "description": "Fix flat or dull tonality with automatic or manual color adjustments"
     }
   ]
 }
