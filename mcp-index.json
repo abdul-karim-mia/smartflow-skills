@@ -1,0 +1,49 @@
+{
+  "servers": [
+    {
+      "name": "Tavily",
+      "url": "https://mcp.tavily.com/mcp/",
+      "apiKeyUrl": "https://app.tavily.com/home",
+      "description": "Web search — real-time search, page extraction, and site crawling built for AI agents."
+    },
+    {
+      "name": "GitHub",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "apiKeyUrl": "https://github.com/settings/tokens",
+      "description": "Search code, read files, and manage issues/PRs across your repos. Use a Personal Access Token as the API key."
+    },
+    {
+      "name": "Context7",
+      "url": "https://mcp.context7.com/mcp",
+      "apiKeyUrl": "https://context7.com/dashboard",
+      "description": "Up-to-date, version-accurate library/API docs and code examples — stops the model guessing at stale APIs. No auth required for basic use."
+    },
+    {
+      "name": "DeepWiki",
+      "url": "https://mcp.deepwiki.com/mcp",
+      "description": "Answer questions about any public GitHub repo's docs and code. No auth required."
+    },
+    {
+      "name": "GitMCP",
+      "url": "https://gitmcp.io/<owner>/<repo>",
+      "description": "Turns any GitHub repo into a searchable doc/code source. No auth — edit the URL to point at a repo."
+    },
+    {
+      "name": "Wolfram Alpha",
+      "url": "https://services.wolfram.com/api/mcp",
+      "apiKeyUrl": "https://developer.wolframalpha.com/",
+      "description": "Computational knowledge engine — math, unit conversion, data, and factual queries with verified answers."
+    },
+    {
+      "name": "BGPT",
+      "url": "https://mcp.bgpt.pro/mcp",
+      "description": "Scientific paper search with structured experimental data extracted from full studies. No auth required."
+    },
+    {
+      "name": "Apify",
+      "url": "https://mcp.apify.com",
+      "apiKeyUrl": "https://console.apify.com/settings/integrations",
+      "description": "4,000+ web scraping & data-extraction tools — fetch reference images, specs, or page content from any site."
+    }
+  ]
+}
